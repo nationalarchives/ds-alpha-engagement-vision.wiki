@@ -8,8 +8,9 @@ PRINCIPLES
 
 1. Understand users and their needs as well as those of none users/potential users.
 2. Make our services and ways of working accessible.
-3. Make our services and ways of working inclusive to all.
+3. Make our services and ways of working inclusive to all (including assisted digital).
 4. Be adventurous as we look at new ways of engaging with our users. 
-5. Bring internal as well as external stakeholders along with us as we develop our services.
-6. 
+5. Bring internal as well as external stakeholders along with us on this journey as participants not as observers.
+6. Be transparent and keep communicate open. 
 7. Keep in mind the whole experience for users so we can provide a joined up experience. 
+
