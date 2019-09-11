@@ -11,6 +11,6 @@ PRINCIPLES
 3. Make our services and ways of working inclusive to all (including assisted digital).
 4. Be adventurous as we look at new ways of engaging with our users. 
 5. Bring internal as well as external stakeholders along with us on this journey as participants not as observers.
-6. Be transparent and keep communicate open. 
+6. Be transparent and keep communication open - be proactive in sharing. 
 7. Keep in mind the whole experience for users so we can provide a joined up experience. 
 
