@@ -4,7 +4,7 @@ What is this stream of Alpha?
 
 We are working to understand how we might work with users in a different way and provide digital services to support and encourage this.  
 
-PRINCIPLES 
+GUIDING PRINCIPLES 
 1. Understand users and their needs as well as those of none users/potential users.
 2. Make our services and ways of working accessible.
 3. Make our services and ways of working inclusive to all (including assisted digital).
@@ -16,7 +16,8 @@ PRINCIPLES
 
 OBJECTIVES
 1. To fully understand our users - and potential users. 
-2. To have cultivated purposeful relationships with TNA and external stakeholders. 
-3. To have extended our reach to users who we have not had a relationship with before and with current users in a new way. 
+2. To cultivate purposeful relationships with TNA and external stakeholders. 
+3. To extend our reach to users who we have not had a relationship with before and with current users in a new way. 
+4. To pilot exciting, innovative co-created services/projects and gather insights from these.
 
 
