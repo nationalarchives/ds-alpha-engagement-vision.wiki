@@ -12,9 +12,11 @@ PRINCIPLES
 5. Bring internal as well as external stakeholders along with us on this journey as participants not as observers.
 6. Be transparent and keep communication open - be proactive in sharing. 
 7. Keep in mind the whole experience for users so we can provide a joined up experience. 
+8. We will work co-creatively and collaboratively in a non-leading, non-directive and meaningful way.
 
 OBJECTIVES
 1. To fully understand our users - and potential users. 
-2. To have cultivated relationshi
+2. To have cultivated purposeful relationships with TNA and external stakeholders. 
+3. To have extended our reach to users who we have not had a relationship with before and with current users in a new way. 
 
 
