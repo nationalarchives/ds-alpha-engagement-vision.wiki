@@ -20,4 +20,3 @@ OBJECTIVES
 3. To extend our reach to users who we have not had a relationship with before and with current users in a new way. 
 4. To pilot exciting, innovative co-created services/projects and gather insights from these.
 
-
